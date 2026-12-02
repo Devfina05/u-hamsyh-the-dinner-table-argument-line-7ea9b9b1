@@ -1,8 +1,8 @@
 """The Dinner Table Argument Line.
 
-Writes one single-sentence, unpopular food opinion to /output/entry.txt
-(falling back to a local entry.txt when /output does not exist).
-The line must stay one sentence, at most 180 characters and 25 words.
+Writes one single-sentence unpopular food opinion to /output/entry.txt
+(or a local entry.txt when /output is absent). One sentence, at most
+180 characters and 25 words.
 """
 
 import os
